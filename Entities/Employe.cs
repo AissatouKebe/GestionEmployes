@@ -22,6 +22,8 @@ public abstract class Employe
 
     public int? DepartementId { get; set; }
     public Departement? Departement { get; set; }
+    
+    public abstract TypeEmploye Type { get; }
 
     public abstract decimal CalculerSalaire();
 }

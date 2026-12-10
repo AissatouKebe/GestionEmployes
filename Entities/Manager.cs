@@ -6,6 +6,8 @@ public class Manager : Employe
 
     public decimal Prime { get; set; }
 
+    public override TypeEmploye Type => TypeEmploye.Manager;
+
     public override decimal CalculerSalaire()
     {
         int nbEmployes = Departement?.Employes.Count(e => !ReferenceEquals(e, this)) ?? 0;

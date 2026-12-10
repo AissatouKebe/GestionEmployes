@@ -6,7 +6,8 @@ public class Stagiaire : Employe
 
     public string Ecole { get; set; } = string.Empty;
     public int DureeMois { get; set; }
-
+    
+    public override TypeEmploye Type => TypeEmploye.Stagiaire;
     public override decimal CalculerSalaire()
     {
         return IndemniteFixe;
