@@ -17,6 +17,8 @@ public class Developpeur : Employe
         }
     }
 
+    public override TypeEmploye Type => TypeEmploye.Developpeur;
+
     public override decimal CalculerSalaire()
     {
         return SalaireBase * (1 + 0.05m * Niveau);
